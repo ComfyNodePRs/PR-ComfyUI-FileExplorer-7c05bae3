@@ -1,0 +1,13 @@
+[project]
+name = "ComfyUI-FileExplorer"
+description = "File Explorer within ComfyUI with multiple file support"
+version = "1.0.0"
+license = { file = "LICENSE.md" }
+
+[project.urls]
+Repository = "https://github.com/OPAlkimist77/ComfyUI-FileExplorer"
+
+[tool.comfy]
+PublisherId = "opalkimist77"
+DisplayName = "ComfyUI-FileExplorer"
+Icon = ""
