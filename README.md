@@ -18,4 +18,4 @@ Using the operative system's file icons/thumbnails as thumbnails for miscellaneo
 
 You can add this node inside a subgraph and expose its main custom UI to the subgraph's widgets - it was designed with that in mind. Well, at least it works on a old version of comfyui-frontend-package (1.45.21) but after that version they added a bug that made such custom widgets impossible to expose and I'm not sure if its already fixed or if it ever will be ([ComfyUI/issues/15189](https://github.com/Comfy-Org/ComfyUI/issues/15189)).
 
-<img width="1871" height="947" alt="1" src="https://github.com/user-attachments/assets/85528b93-ebba-4f27-bb99-2d0e83561fb9" />
+<img width="1635" height="974" alt="1" src="https://github.com/user-attachments/assets/f2a17dd2-4525-43c1-9450-1414e53b9326" />
